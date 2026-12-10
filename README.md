@@ -221,7 +221,7 @@ Workers who are owed wages often cannot find or afford the right lawyer. FairCla
 
 ## Off the clock
 
-Drawing, and cooking the Punjabi and Hyderabadi food I grew up on.
+cooking the Punjabi food I grew up on.
 
 <p align="center">
   <sub>Every figure on this page is drawn by <a href="scripts/build.py">one Python script</a> in this repo. No templates, no third-party widgets.</sub>
